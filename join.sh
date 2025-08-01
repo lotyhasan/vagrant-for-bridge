@@ -1,0 +1,1 @@
+kubeadm join 172.16.1.190:6443 --token zq8wo4.rrif3mvd8lw3qnm7 --discovery-token-ca-cert-hash sha256:3da411882982af590691e66936a572a7af685d79e3728a5e92b091116eab26e6
